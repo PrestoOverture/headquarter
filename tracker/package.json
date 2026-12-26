@@ -1,6 +1,6 @@
 {
   "name": "crewmeter",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Local, read-only tracker of how your coding agents (Claude Code, Codex, OpenCode) actually performed: landed rate, 14-day rework, tokens and your attention, per agent combination.",
   "license": "MIT",
   "repository": {
